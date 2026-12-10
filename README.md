@@ -4,7 +4,7 @@ This beginner project parses a generated authentication log and summarizes succe
 
 ## Ethics and scope
 
-Scanning or attacking systems you do not own or have written permission to test is illegal. This project uses only generated sample logs; do not use it to access or test systems without authorization.
+Scanning or attacking systems you do not own or have written permission to test is illegal. This project uses only generated sample logs, do not use it to access or test systems without authorization.
 
 ## Run
 
