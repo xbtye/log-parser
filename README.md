@@ -1,4 +1,4 @@
-# LogSentry: Sample Authentication Log Parser
+# LogsEntry: Sample Authentication Log Parser
 
 This beginner project parses a generated authentication log and summarizes successful and failed login attempts.
 
