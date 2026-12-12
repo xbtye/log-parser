@@ -1,5 +1,3 @@
-"""Parse generated authentication logs and summarize login results."""
-
 import argparse
 import re
 
@@ -13,7 +11,6 @@ LOG_PATTERN = re.compile(
 
 
 def parse_log(path):
-    """Print every input line and return parsed entries and malformed count."""
     entries = []
     malformed_count = 0
 
