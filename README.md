@@ -9,7 +9,7 @@ Scanning or attacking systems you do not own or have written permission to test 
 ## Run
 
 ```bash
-python logs.py
+python logsentry.py
 ```
 
 To parse another log file, pass its path:
