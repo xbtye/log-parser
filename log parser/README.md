@@ -9,13 +9,13 @@ Scanning or attacking systems you do not own or have written permission to test 
 ## Run
 
 ```bash
-python logs.py
+python logsentry.py
 ```
 
 To parse another log file, pass its path:
 
 ```bash
-python logs.py path/to/auth.log
+python logsentry.py path/to/auth.log
 ```
 
 Each valid line must use this format:
@@ -25,3 +25,14 @@ Each valid line must use this format:
 ```
 
 Lines that do not match are counted and skipped.
+
+The parser reports failed-login totals by IP and username, then flags an IP or
+username with at least 5 failures in any 2-minute window. Change
+`FAILURE_THRESHOLD` and `FAILURE_WINDOW` near the top of `logsentry.py` to
+adjust the rule.
+
+Run the detection tests with:
+
+```bash
+pytest
+```

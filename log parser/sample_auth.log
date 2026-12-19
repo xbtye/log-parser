@@ -60,3 +60,8 @@
 2026-12-10 09:00:59 username=taylor ip=192.168.1.69 status=FAILED
 This line is intentionally malformed
 2026-12-10 09:01:02 username=unknown ip=not-an-ip status=SUCCESS
+2026-12-10 09:02:00 username=target ip=203.0.113.50 status=FAILED
+2026-12-10 09:02:15 username=target ip=203.0.113.50 status=FAILED
+2026-12-10 09:02:30 username=target ip=203.0.113.50 status=FAILED
+2026-12-10 09:02:45 username=target ip=203.0.113.50 status=FAILED
+2026-12-10 09:03:00 username=target ip=203.0.113.50 status=FAILED
