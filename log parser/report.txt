@@ -1,0 +1,11 @@
+LogsEntry report
+===============
+Total lines: 67
+Parsed lines: 65
+Successful logins: 40
+Failed logins: 25
+Malformed lines skipped: 2
+
+Alerts (5+ failures within 2 minutes)
+failed_logins_by_ip: 2026-12-10 09:03:00 | IP 203.0.113.50 | user target | 5 failures
+failed_logins_by_user: 2026-12-10 09:03:00 | IP 203.0.113.50 | user target | 5 failures

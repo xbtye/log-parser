@@ -1,0 +1,16 @@
+[
+  {
+    "time": "2026-12-10 09:03:00",
+    "ip": "203.0.113.50",
+    "user": "target",
+    "count": 5,
+    "rule_name": "failed_logins_by_ip"
+  },
+  {
+    "time": "2026-12-10 09:03:00",
+    "ip": "203.0.113.50",
+    "user": "target",
+    "count": 5,
+    "rule_name": "failed_logins_by_user"
+  }
+]
